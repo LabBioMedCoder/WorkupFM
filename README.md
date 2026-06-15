@@ -37,7 +37,7 @@ python -m workupflow.scripts.train --dataset my_dataset --run-name my_run --epoc
 ## Evaluate
 
 ```bash
-python -m workupflow.scripts.evaluate --run-dir runs/my_run --split test --nfe 30 --scenarios mixed cell panel mar --holdout-rates 0.1 0.3 0.5
+python -m workupflow.scripts.evaluate --run-dir runs/my_run --split test --nfe 30 --scenarios mcar mar mnar block mixed --holdout-rates 0.1 0.3 0.5
 ```
 
 ## Sample Imputations
@@ -50,4 +50,3 @@ python -m workupflow.scripts.sample --run-dir runs/my_run --split test --n-imput
 
 - `target_num` contains continuous targets.
 - `target_cat` currently expects binary categorical targets.
-- Keep dataset-specific configs and raw data local unless you have permission to publish them.

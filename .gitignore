@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local data and private dataset-specific configs.
+data/
+datasets/
+configs/*.yaml
+!configs/template.yaml
+configs/*.json
+!configs/*.example.json
+
+# Training and evaluation outputs.
+runs/
+outputs/
+checkpoints/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+
+# Local notebooks, reports, and manuscript artifacts.
+.ipynb_checkpoints/
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.zip
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
