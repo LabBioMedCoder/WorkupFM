@@ -1,0 +1,8 @@
+[project]
+name = "workupflow-ehr-imputation"
+version = "0.1.0"
+description = "Clinical workup-guided flow matching for EHR imputation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

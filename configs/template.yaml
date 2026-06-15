@@ -1,0 +1,47 @@
+name: my_dataset
+path: datasets/my_dataset.csv
+
+# Optional binary label for downstream utility reports. Leave null if unavailable.
+label_col: outcome
+
+# Columns used as observed conditioning information.
+condition_cont:
+  - age
+condition_cat:
+  - sex
+
+# Columns to impute. target_cat currently assumes binary categorical targets.
+target_num:
+  - lab_value_1
+  - lab_value_2
+target_cat:
+  - binary_flag_1
+
+condition_cat_cardinalities:
+  sex: 2
+cat_cardinalities:
+  binary_flag_1: 2
+
+panels:
+  demographics:
+    - age
+    - sex
+  labs:
+    - lab_value_1
+    - lab_value_2
+  flags:
+    - binary_flag_1
+
+# Use null for an open bound. Per-column bounds override defaults.
+bounds:
+  __default_min__: null
+  __default_max__: null
+  lab_value_1: [0.0, null]
+  lab_value_2: [0.0, 100.0]
+
+# Optional clinical constraints. Keep empty unless you use a supported formula name
+# in workupflow/constraints.py, such as anion_gap_formula or map_formula.
+structural_constraints: []
+
+# Optional binary-flag/count consistency constraints.
+logic_constraints: []
